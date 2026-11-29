@@ -10,7 +10,7 @@
         "bun": "bun run src/server.ts"
     },
     "devDependencies": {
-        "@wxn0brp/flanker-ui": "^0.5.1",
+        "@wxn0brp/flanker-ui": "^0.6.0",
         "sass": "^1.99.0"
     },
     "dependencies": {
