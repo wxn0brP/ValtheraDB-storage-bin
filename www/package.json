@@ -11,7 +11,7 @@
     },
     "devDependencies": {
         "@wxn0brp/flanker-ui": "^0.5.1",
-        "sass": "^1.99.0"
+        "sass": "^2.0.0"
     },
     "dependencies": {
         "@wxn0brp/falcon-frame": "^0.8.1"
